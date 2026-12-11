@@ -1,0 +1,17 @@
+{
+  "name": "arman-plugins",
+  "owner": {
+    "name": "Aarman99"
+  },
+  "metadata": {
+    "description": "Personal Claude Code plugin marketplace by Aarman99"
+  },
+  "plugins": [
+    {
+      "name": "arman",
+      "source": "./plugins/arman",
+      "description": "Arman tools, including the Arman Design System skill",
+      "version": "1.0.0"
+    }
+  ]
+}
